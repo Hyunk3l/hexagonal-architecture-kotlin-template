@@ -6,7 +6,7 @@ plugins {
     id("io.spring.dependency-management") version "1.1.7"
     kotlin("jvm") version "2.5.0"
     kotlin("plugin.spring") version "2.5.0"
-    id("org.flywaydb.flyway") version "13.13.0"
+    id("org.flywaydb.flyway") version "13.15.0"
 }
 
 group = "{{ group_name }}"
@@ -33,8 +33,8 @@ dependencies {
     implementation("io.arrow-kt:arrow-core:2.4.0")
     implementation("com.zaxxer:HikariCP:7.1.0")
     implementation("org.postgresql:postgresql:42.7.15")
-    implementation("org.flywaydb:flyway-core:13.13.0")
-    implementation("org.flywaydb:flyway-database-postgresql:13.13.0")
+    implementation("org.flywaydb:flyway-core:13.15.0")
+    implementation("org.flywaydb:flyway-database-postgresql:13.15.0")
     implementation(platform("org.apache.logging.log4j:log4j-bom:2.26.1"))
 
     testImplementation("org.springframework.boot:spring-boot-starter-test") {
